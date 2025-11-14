@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body{
+  @apply text-white bg-black
+}
+.slider-features{
+  @apply flex relative overflow-x-auto transition-transform 
+}
+
+.overlay-number{
+  @apply absolute flex-initial text-2xl
+}
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 340px;
+  --breakpoint-md: 540px;
+  --breakpoint-lg: 768px;
+  --breakpoint-xl: 1180px;
+
+  
+  --container-padding-default: 12px;
+  --container-padding-md: 32px;
+}
+
+@layer utilities {
+  .slider-features::-webkit-scroll bar{
+  display: none;
+}
+.slider-features {
+  -ms-overflow-style:none;
+  scrollbar-width: none;
+}
+}
